@@ -1,0 +1,63 @@
+
+{
+  "$schema": "https://fundingjson.org/schema/v1.1.1.json",
+  "version": "v1.1.1",
+  "entity": {
+    "type": "individual",
+    "role": "owner",
+    "name": "Mitali Sinha",
+    "email": "mitalisinha774@gmail.com",
+    "description": "I'm an independent software engineer from India working primarily with Rust, systems programming and distributed infrastructure. I build open-source projects from scratch and share my work and technical learnings with the developer community.",
+    "webpageUrl": {
+      "url": "https://github.com/Kayleexx"
+    }
+  },
+  "projects": [
+    {
+      "guid": "marin",
+      "name": "Marin",
+      "description": "Marin is an open-source, local-first AI assistant powered by an independent LLM inference runtime built from scratch in Rust and CUDA. The project explores efficient local inference, custom GPU kernels, quantization and hardware-aware memory management without relying on external inference APIs.",
+      "webpageUrl": {
+        "url": "https://github.com/Kayleexx/marin"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/Kayleexx/marin"
+      },
+      "licenses": [
+        "spdx:Apache-2.0"
+      ],
+      "tags": [
+        "rust",
+        "cuda",
+        "ai",
+        "llm",
+        "inference",
+        "gpu",
+        "systems-programming"
+      ]
+    }
+  ],
+  "funding": {
+    "channels": [
+      {
+        "guid": "bank-transfer",
+        "type": "bank",
+        "description": "Please contact me via email for bank transfer details"
+      }
+    ],
+    "plans": [
+      {
+        "guid": "marin-development",
+        "status": "active",
+        "name": "Marin Development and Sustainability",
+        "description": "I'm seeking six months of funding to continue developing Marin, making private local LLM inference more accessible on consumer hardware through an independent Rust and CUDA runtime.\n\nPlanned milestones:\n\n- Months 1–2: Improve inference correctness, GPU memory management and reproducible benchmarking.\n- Months 3–4: Expand model compatibility, optimize CUDA execution and evaluate performance across different GPU architectures.\n- Months 5–6: Improve installation, runtime stability, documentation and contributor onboarding.\n\nFunding breakdown:\n- Developer compensation: INR 300,000\n- GPU compute and hardware testing: INR 80,000\n- Infrastructure expenses: INR 20,000\n\nAll funded development will remain open source under Apache-2.0, with publicly documented benchmarks and quarterly community updates.",
+        "amount": 400000,
+        "currency": "INR",
+        "frequency": "one-time",
+        "channels": [
+          "bank-transfer"
+        ]
+      }
+    ]
+  }
+}
