@@ -50,7 +50,7 @@
         "guid": "marin-development",
         "status": "active",
         "name": "Marin Development and Sustainability",
-        "description": "I'm seeking six months of funding to continue developing Marin, making private local LLM inference more accessible on consumer hardware through an independent Rust and CUDA runtime.\n\nPlanned milestones:\n\n- Months 1–2: Improve inference correctness, GPU memory management and reproducible benchmarking.\n- Months 3–4: Expand model compatibility, optimize CUDA execution and evaluate performance across different GPU architectures.\n- Months 5–6: Improve installation, runtime stability, documentation and contributor onboarding.\n\nFunding breakdown:\n- Developer compensation: INR 300,000\n- GPU compute and hardware testing: INR 80,000\n- Infrastructure expenses: INR 20,000\n\nAll funded development will remain open source under Apache-2.0, with publicly documented benchmarks and quarterly community updates.",
+        "description": "Seeking six months of funding to improve Marin's local LLM inference runtime in Rust and CUDA.\n\nMonths 1-2: Inference correctness, GPU memory management and benchmarks.\nMonths 3-4: Model compatibility and CUDA optimizations.\nMonths 5-6: Runtime stability, installation and documentation.\n\nBudget: INR 300,000 developer compensation, INR 80,000 GPU compute, INR 20,000 infrastructure.\n\nAll work will remain Apache-2.0 licensed, with public benchmarks and quarterly community updates.",
         "amount": 400000,
         "currency": "INR",
         "frequency": "one-time",
@@ -61,3 +61,4 @@
     ]
   }
 }
+
